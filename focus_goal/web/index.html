@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="focus_goal">
+  <meta name="google-signin-client_id"
+      content="29374889414-np3e0vnsqbg3hr97v9kg0vlrus6gqq0o.apps.googleusercontent.com">
+
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="manifest" href="manifest.json">
+
+  <title>focus_goal</title>
+</head>
+
+<body>
+  <!-- Firebase Compat SDK (required for Flutter Web) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+
+  <!-- Initialize Firebase BEFORE Flutter loads -->
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyA1T2JPzmG3-ydkB4zqfKg8O-s-2wKsKsg",
+      authDomain: "counter-fbb11.firebaseapp.com",
+      databaseURL: "https://counter-fbb11-default-rtdb.firebaseio.com",
+      projectId: "counter-fbb11",
+      storageBucket: "counter-fbb11.appspot.com",
+      messagingSenderId: "29374889414",
+      appId: "1:29374889414:web:199b626ac83237625906c7"
+    };
+
+    firebase.initializeApp(firebaseConfig);
+  </script>
+
+  <!-- Load Flutter Web App -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+
+</html>

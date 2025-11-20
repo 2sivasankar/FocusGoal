@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "29374889414",
+    "firebase_url": "https://counter-fbb11-default-rtdb.firebaseio.com",
+    "project_id": "counter-fbb11",
+    "storage_bucket": "counter-fbb11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:29374889414:android:5a7fe3f63d3d3b5f5906c7",
+        "android_client_info": {
+          "package_name": "com.example.focus_goal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "29374889414-np3e0vnsqbg3hr97v9kg0vlrus6gqq0o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXZRrWEfb1xccRW0kwMrFBHcqwGEHNzbc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "29374889414-np3e0vnsqbg3hr97v9kg0vlrus6gqq0o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "29374889414-bgertd13r7n81114kq1ltqd4g7g2ojgo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.focusGoal"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
