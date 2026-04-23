@@ -1,0 +1,7 @@
+<!-- android/app/src/profile/AndroidManifest.xml -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Only Internet for Flutter tools -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+</manifest>
